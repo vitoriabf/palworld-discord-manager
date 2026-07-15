@@ -1,0 +1,12 @@
+services:
+  palworld-discord-bot:
+    build: .
+    container_name: palworld-discord-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data   # banco de estado + heartbeat (sobrevive a restarts)
+      - ./logs:/app/logs   # arquivos de log
+    # Se usar SSH provider, monte a chave privada aqui (somente leitura):
+    # - ./id_ed25519:/app/data/id_ed25519:ro
