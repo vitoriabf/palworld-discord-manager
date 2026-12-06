@@ -1,5 +1,7 @@
 # Palworld Discord Manager
 
+> 🎮 **É jogador?** Veja o [manual de uso no Discord](COMO-USAR.md).
+
 Bot do Discord que liga, desliga, reinicia e monitora um servidor dedicado de Palworld hospedado em uma empresa de game hosting (Pterodactyl e compatíveis) ou em um VPS próprio (SSH + systemd). Desliga o servidor automaticamente quando fica vazio, com salvamento do mundo e proteções contra desligamento acidental.
 
 ## Arquitetura
